@@ -41,6 +41,7 @@
 |---|---|---|
 | **TheRide** | Ride-hailing web app (inDrive-style) with a fare-bargaining feature between passengers and drivers — team project | PHP, MySQL, JavaScript |
 | [**Ruang Rupa**](https://github.com/SalmanAlfarizi-msd/ruang-rupa) | Custom furniture website MVP with product catalog, 2D configurator, quote requests stored in SQLite, and an admin dashboard for follow-ups | JavaScript, Node.js, SQLite |
+| [**Ruang Pegawai**](https://github.com/SalmanAlfarizi-msd/ruang-pegawai) | Employee management web app with secure admin login, CRUD with CSRF protection, and a Chart.js dashboard (gender, education, age, city) — Uji Kompetensi Junior Web Programming | PHP, MySQL, JavaScript, Chart.js |
 | [**kelompok10_pemweb**](https://github.com/SalmanAlfarizi-msd/kelompok10_pemweb) | Web Programming course project (group 10) | PHP |
 
 ## 🛠️ Tech Stack
