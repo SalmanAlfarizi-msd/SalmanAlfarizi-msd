@@ -1,16 +1,17 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&height=180&section=header&text=Salman%20Alfarizi&fontSize=40&fontColor=ffffff&desc=Full%20Stack%20Developer&descAlignY=72&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&height=180&section=header&text=Salman%20Alfarizi&fontSize=40&fontColor=ffffff&desc=Full%20Stack%20Web%20Developer%20%7C%20Cybersecurity%20Enthusiast&descAlignY=72&descSize=17" width="100%"/>
 
 <h1 align="center">👋 Hi, I'm Salman Alfarizi</h1>
 
 <p align="center">
-  <b>Full Stack Developer</b> based in Surabaya, Indonesia 🇮🇩<br/>
+  <b>Full Stack Web Developer</b> & <b>Cybersecurity Enthusiast</b> based in Surabaya, Indonesia 🇮🇩<br/>
   Informatics Student at UPN "Veteran" Jawa Timur
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Frontend-HTML%2C%20CSS%2C%20JavaScript-38bdf8?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Backend-PHP-8b5cf6?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Database-MySQL-f59e0b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Backend-PHP%20%26%20Node.js-8b5cf6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Database-MySQL%20%26%20SQLite-f59e0b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Security-4%20Certifications-ef4444?style=flat-square"/>
 </p>
 
 <p align="center">
@@ -29,28 +30,36 @@
 
 ## 👨‍💻 About Me
 
-- 🌐 Membangun aplikasi web end-to-end: dari tampilan, backend, sampai database
-- 🎓 Mahasiswa Informatika di UPN "Veteran" Jawa Timur
-- 🎯 Fokus menulis kode yang rapi, terstruktur, dan siap dipakai
+- 🌐 I build web applications end-to-end — from the user interface to the backend and database
+- 🛡️ Strong interest in cybersecurity, with 4 certifications that shape how I build secure software
+- 🎓 Informatics student at UPN "Veteran" Jawa Timur
+- 💼 Open to internship opportunities in web development and cybersecurity
 
 ## 🚀 Projects
 
-| Project | Deskripsi | Tech Stack |
+| Project | Description | Tech Stack |
 |---|---|---|
-| **TheRide** | Web app ride-hailing ala inDrive dengan fitur tawar-menawar tarif antara penumpang dan driver (project tim) | PHP, MySQL, JavaScript |
-| [**ruang-rupa**](https://github.com/SalmanAlfarizi-msd/ruang-rupa) | Deskripsi singkat project ini | JavaScript |
-| [**kelompok10_pemweb**](https://github.com/SalmanAlfarizi-msd/kelompok10_pemweb) | Project mata kuliah Pemrograman Web (kelompok 10) | PHP |
+| **TheRide** | Ride-hailing web app (inDrive-style) with a fare-bargaining feature between passengers and drivers — team project | PHP, MySQL, JavaScript |
+| [**Ruang Rupa**](https://github.com/SalmanAlfarizi-msd/ruang-rupa) | Custom furniture website MVP with product catalog, 2D configurator, quote requests stored in SQLite, and an admin dashboard for follow-ups | JavaScript, Node.js, SQLite |
+| [**kelompok10_pemweb**](https://github.com/SalmanAlfarizi-msd/kelompok10_pemweb) | Web Programming course project (group 10) | PHP |
 
 ## 🛠️ Tech Stack
 
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=php,js,html,css,python"/>
 
-**Frameworks & Database**<br/>
-<img src="https://skillicons.dev/icons?i=bootstrap,tailwind,mysql"/>
+**Frameworks, Runtime & Database**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,bootstrap,tailwind,mysql,sqlite"/>
 
 **Tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+## 🛡️ Certifications
+
+- 🏅 **Cyber Security Engineer** — Latihacks (Jun 2025)
+- 🏅 **How to Make Your Proxmox Server Anti Down** — ID-Networkers (Jun 2025)
+- 🏅 **Certificate of Completion** — CyberAcademy (May 2025)
+- 🏅 **Cybersecurity: Digital Protection** — We Are Sinergy | Creative Hub (Jan 2025)
 
 ## 📊 GitHub Stats
 
