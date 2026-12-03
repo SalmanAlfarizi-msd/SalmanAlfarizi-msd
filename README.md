@@ -58,4 +58,11 @@
   <img src="https://streak-stats.demolab.com?user=SalmanAlfarizi-msd&theme=tokyonight&hide_border=true"/>
 </p>
 
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SalmanAlfarizi-msd/SalmanAlfarizi-msd/output/github-snake-dark.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/SalmanAlfarizi-msd/SalmanAlfarizi-msd/output/github-snake.svg" width="100%"/>
+</picture>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:1e3a8a&height=100&section=footer" width="100%"/>
