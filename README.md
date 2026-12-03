@@ -30,7 +30,6 @@
 
 - 🌐 Membangun aplikasi web end-to-end: dari tampilan, backend, sampai database
 - 🎓 Mahasiswa Informatika di UPN "Veteran" Jawa Timur
-- 🔭 Sedang mengerjakan **TheRide**, web app ride-hailing dengan fitur tawar-menawar tarif
 - 🎯 Fokus menulis kode yang rapi, terstruktur, dan siap dipakai
 
 ## 🚀 Projects
