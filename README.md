@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Frontend-HTML%2C%20CSS%2C%20JavaScript-38bdf8?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Backend-PHP%20%26%20Node.js-8b5cf6?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Database-MySQL%20%26%20SQLite-f59e0b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Frontend-Next.js%2C%20React%2C%20TypeScript-38bdf8?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Backend-NestJS%2C%20Node.js%2C%20PHP-8b5cf6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Database-PostgreSQL%2C%20MySQL%2C%20SQLite-f59e0b?style=flat-square"/>
   <img src="https://img.shields.io/badge/Security-4%20Certifications-ef4444?style=flat-square"/>
 </p>
 
@@ -39,6 +39,7 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
+| [**Lancar Jaya**](https://github.com/SalmanAlfarizi-msd/lancar-jaya) | Custom furniture studio web app with a Three.js 3D configurator, catalog, cart & checkout, custom-order workflow with Job Order Costing quotes, revisions, and an admin panel | Next.js 16, React 19, NestJS 12, Three.js, PGlite, TypeScript, Playwright |
 | **TheRide** | Ride-hailing web app (inDrive-style) with a fare-bargaining feature between passengers and drivers — team project | PHP, MySQL, JavaScript |
 | [**Ruang Rupa**](https://github.com/SalmanAlfarizi-msd/ruang-rupa) | Custom furniture website MVP with product catalog, 2D configurator, quote requests stored in SQLite, and an admin dashboard for follow-ups | JavaScript, Node.js, SQLite |
 | [**Ruang Pegawai**](https://github.com/SalmanAlfarizi-msd/ruang-pegawai) | Employee management web app with secure admin login, CRUD with CSRF protection, and a Chart.js dashboard (gender, education, age, city) — Uji Kompetensi Junior Web Programming | PHP, MySQL, JavaScript, Chart.js |
@@ -47,13 +48,13 @@
 ## 🛠️ Tech Stack
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=php,js,html,css,python"/>
+<img src="https://skillicons.dev/icons?i=ts,js,php,html,css,python"/>
 
 **Frameworks, Runtime & Database**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,bootstrap,tailwind,mysql,sqlite"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,nestjs,nodejs,threejs,postgres,mysql,sqlite,bootstrap,tailwind"/>
 
 **Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pnpm"/>
 
 ## 🛡️ Certifications
 
