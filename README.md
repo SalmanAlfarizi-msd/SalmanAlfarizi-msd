@@ -58,8 +58,4 @@
   <img src="https://streak-stats.demolab.com?user=SalmanAlfarizi-msd&theme=tokyonight&hide_border=true"/>
 </p>
 
-## 👾 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SalmanAlfarizi-msd&theme=tokyo-night&hide_border=true" width="100%"/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:1e3a8a&height=100&section=footer" width="100%"/>
